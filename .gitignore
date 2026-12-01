@@ -1,0 +1,12 @@
+# Saída de compilação
+out/
+*.class
+
+# Configuração de IDE
+.idea/
+*.iml
+.vscode/
+
+# Documentos
+*.docx
+*.pdf

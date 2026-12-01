@@ -1,0 +1,23 @@
+# TIPO|nome|palavras-chave (separadas por virgula)|respostas (separadas por ;)
+CONVERSA|Dor|dor,lesao,machucado,machuquei|Sentir dor não é normal. Pare o exercício e procure um médico ou fisioterapeuta.
+EXERCICIO|Supino reto|supino,peito,peitoral,triceps,barra,academia|Deite no banco, desça a barra até o peito e empurre de volta. Trabalha peito e tríceps.
+EXERCICIO|Flexão de braço|flexao,flexoes,peito,peitoral,triceps,casa,equipamento|Mãos no chão, corpo reto, desça o peito até perto do chão e suba. Pode fazer em casa, sem equipamento.
+EXERCICIO|Crucifixo|crucifixo,peito,peitoral,halter,halteres,academia|Deitado, abra os braços com halteres em arco e volte. Isola o peito.
+EXERCICIO|Rosca direta|rosca,biceps,braco,bracos,barra,halter,halteres|Cotovelos colados ao corpo, suba o peso até os ombros. Trabalha o bíceps.
+EXERCICIO|Puxada frontal|puxada,costas,dorsal,biceps,maquina,academia|Sentado na máquina, puxe a barra até o peito. Trabalha costas e bíceps.
+EXERCICIO|Remada curvada|remada,costas,dorsal,biceps,barra,academia|Tronco inclinado e coluna reta, puxe a barra até o umbigo. Trabalha as costas.
+EXERCICIO|Barra fixa|barra,fixa,costas,biceps,casa|Pendurado na barra, puxe o corpo até o queixo passar dela. Trabalha costas e bíceps.
+EXERCICIO|Agachamento|agachamento,agachar,perna,pernas,coxa,gluteo,casa,academia|Pés na largura dos ombros, desça como se fosse sentar e suba. Trabalha pernas e glúteos.
+EXERCICIO|Leg press|leg,press,perna,pernas,coxa,maquina,academia|Na máquina, empurre a plataforma com os pés sem travar os joelhos. Trabalha as pernas.
+EXERCICIO|Afundo|afundo,passada,perna,pernas,gluteo,casa|Dê um passo à frente e desça até os joelhos formarem 90 graus. Trabalha pernas e glúteos.
+EXERCICIO|Desenvolvimento|desenvolvimento,ombro,ombros,halter,halteres,academia|Sentado, empurre os halteres da altura das orelhas para cima. Trabalha os ombros.
+EXERCICIO|Elevação lateral|elevacao,lateral,ombro,ombros,halter,halteres|Eleve os halteres para os lados até a altura dos ombros. Trabalha os ombros.
+EXERCICIO|Tríceps pulley|triceps,braco,bracos,pulley,polia,maquina,academia|Na polia, estenda os braços para baixo com os cotovelos parados. Trabalha o tríceps.
+EXERCICIO|Prancha|prancha,abdomen,abdominal,barriga,core,casa|Apoie antebraços e pés no chão e mantenha o corpo reto por 30 segundos. Trabalha o abdômen.
+EXERCICIO|Abdominal|abdominal,abdominais,abdomen,barriga,casa|Deitado com os joelhos dobrados, suba o tronco e desça devagar. Trabalha o abdômen.
+EXERCICIO|Polichinelo|polichinelo,cardio,emagrecer,queimar,gordura,casa|Salte abrindo pernas e braços e volte. Ótimo cardio para emagrecer.
+EXERCICIO|Burpee|burpee,cardio,emagrecer,queimar,gordura,casa|Agache, jogue as pernas para trás, volte e salte. Cardio intenso para emagrecer.
+EXERCICIO|Corrida na esteira|corrida,correr,esteira,cardio,emagrecer,academia|Aqueça caminhando e depois corra em ritmo confortável. Ajuda a emagrecer.
+CONVERSA|Saudação|oi,ola,eai,bom,boa|Olá! Me diga que músculo quer treinar ou seu objetivo.;Oi! O que vamos treinar hoje?
+CONVERSA|Agradecimento|obrigado,obrigada,valeu|De nada! Bom treino!;Disponha!
+CONVERSA|Despedida|tchau,falou|Até mais! Bom treino!
